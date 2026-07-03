@@ -36,3 +36,15 @@ Licensed under the Apache License. See [LICENSE](/LICENSE)
 Skills Network
 
 ## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
+
+## Project Overview
+
+This project demonstrates a complete CI/CD workflow using GitHub Actions, Tekton, and OpenShift Pipelines.
+
+The project includes:
+
+- Python linting with flake8
+- Unit testing with nose
+- GitHub Actions automation
+- Tekton tasks and pipelines
+- OpenShift application deployment
